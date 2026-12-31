@@ -9763,7 +9763,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 31.75 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -9924,7 +9924,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 57.15 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10085,7 +10085,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 82.55 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10246,7 +10246,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 107.95 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10407,7 +10407,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 133.35 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10568,7 +10568,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 158.75 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10729,7 +10729,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 184.15 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10890,7 +10890,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 209.55 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11051,7 +11051,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 234.95 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11212,7 +11212,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 260.35 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11373,7 +11373,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 285.75 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11534,7 +11534,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 311.15 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11695,7 +11695,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 336.55 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11856,7 +11856,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-2U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-2U-NoLED"
 			(at 387.35 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12017,7 +12017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1.5U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1.5U-NoLED"
 			(at 31.75 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -12179,7 +12179,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 82.55 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -12340,7 +12340,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 107.95 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -12501,7 +12501,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 133.35 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -12662,7 +12662,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 158.75 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -12823,7 +12823,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 184.15 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -12984,7 +12984,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 209.55 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13145,7 +13145,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 234.95 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13306,7 +13306,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 260.35 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13467,7 +13467,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 285.75 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13628,7 +13628,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 311.15 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13789,7 +13789,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 336.55 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13950,7 +13950,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 361.95 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -14111,7 +14111,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1.5U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1.5U-NoLED"
 			(at 387.35 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -14272,7 +14272,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1.75U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1.75U-NoLED"
 			(at 31.75 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -14433,7 +14433,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 82.55 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -14594,7 +14594,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 107.95 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -14755,7 +14755,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 133.35 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -14916,7 +14916,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 158.75 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -15077,7 +15077,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 184.15 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -15238,7 +15238,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 209.55 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -15399,7 +15399,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 234.95 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -15560,7 +15560,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 260.35 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -15721,7 +15721,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 285.75 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -15882,7 +15882,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 311.15 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -16043,7 +16043,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 336.55 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -16204,7 +16204,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-2.25U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-2.25U-NoLED"
 			(at 361.95 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -16365,7 +16365,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-2.25U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-2.25U-NoLED"
 			(at 57.15 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16526,7 +16526,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 82.55 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16687,7 +16687,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 107.95 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16848,7 +16848,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 133.35 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17009,7 +17009,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 158.75 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17170,7 +17170,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 184.15 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17331,7 +17331,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 209.55 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17492,7 +17492,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 234.95 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17653,7 +17653,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 260.35 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17814,7 +17814,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 285.75 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17975,7 +17975,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1.75U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1.75U-NoLED"
 			(at 336.55 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -18136,7 +18136,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 361.95 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -18297,7 +18297,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 387.35 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -18458,7 +18458,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1.25U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1.25U-NoLED"
 			(at 31.75 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -18619,7 +18619,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1.25U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1.25U-NoLED"
 			(at 57.15 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -18780,7 +18780,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1.25U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1.25U-NoLED"
 			(at 107.95 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -18941,7 +18941,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-6.25U-ReversedStabilizers-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-6.25U-ReversedStabilizers-NoLED"
 			(at 184.15 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -19102,7 +19102,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 285.75 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -19263,7 +19263,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 311.15 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -19424,7 +19424,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 336.55 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -19585,7 +19585,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 361.95 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -19746,7 +19746,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MX_Alps_Hybrid:MX-1U-NoLED"
+		(property "Footprint" "MX_Only:MXOnly-1U-NoLED"
 			(at 387.35 128.27 0)
 			(hide yes)
 			(show_name no)
