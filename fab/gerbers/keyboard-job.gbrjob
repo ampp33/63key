@@ -5,12 +5,12 @@
       "Application": "Pcbnew",
       "Version": "10.0.5"
     },
-    "CreationDate": "2026-12-31T00:52:32-06:00"
+    "CreationDate": "2027-01-01T00:13:16-06:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
-      "Name": "keyboard_rerouted",
-      "GUID": "6b657962-6f61-4726-945f-7265726f7574",
+      "Name": "keyboard",
+      "GUID": "6b657962-6f61-4726-942e-6b696361645f",
       "Revision": "rev?"
     },
     "Size": {
@@ -34,47 +34,47 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "keyboard_rerouted-F_Cu.gtl",
+      "Path": "keyboard-F_Cu.gtl",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "keyboard_rerouted-B_Cu.gbl",
+      "Path": "keyboard-B_Cu.gbl",
       "FileFunction": "Copper,L2,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "keyboard_rerouted-F_Paste.gtp",
+      "Path": "keyboard-F_Paste.gtp",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "keyboard_rerouted-B_Paste.gbp",
+      "Path": "keyboard-B_Paste.gbp",
       "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "keyboard_rerouted-F_Silkscreen.gto",
+      "Path": "keyboard-F_Silkscreen.gto",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "keyboard_rerouted-B_Silkscreen.gbo",
+      "Path": "keyboard-B_Silkscreen.gbo",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "keyboard_rerouted-F_Mask.gts",
+      "Path": "keyboard-F_Mask.gts",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "keyboard_rerouted-B_Mask.gbs",
+      "Path": "keyboard-B_Mask.gbs",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "keyboard_rerouted-Edge_Cuts.gm1",
+      "Path": "keyboard-Edge_Cuts.gm1",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }
